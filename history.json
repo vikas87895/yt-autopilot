@@ -350,5 +350,21 @@
   "fmt": "long",
   "id": "jMHQreGELqs",
   "when": "2026-11-30T16:30:00.000Z"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Mosquito Needle Biomimicry (मच्छर के डंक से बनी दर्द-रहित सुई)",
+  "title": "Mosquito Needle Science: मच्छर के डंक से बनी दर्द-रहित सुई!",
+  "fmt": "short",
+  "id": "Hep4ggCXFl8",
+  "when": "2026-12-01T13:30:00.000Z"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Lotus Leaf Biomimicry: कमल के पत्ते का रहस्य और सेल्फ-क्लीनिंग तकनीक (Self-Cleaning & Stain-Proof Tech)",
+  "title": "Lotus Effect क्या है? कमल के पत्ते का सेल्फ-क्लीनिंग रहस्य",
+  "fmt": "long",
+  "id": "5CQLfXryz0k",
+  "when": "2026-12-01T16:30:00.000Z"
  }
 ]
